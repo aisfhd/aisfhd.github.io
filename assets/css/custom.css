@@ -411,13 +411,13 @@ a:visited {
 }
 
 /* --- 8.1b. Ordered list: numbered stages via counter + pseudo-element --- */
-.services-stages {
+.services .services-stages {
   list-style: none;
   counter-reset: stages;
   padding-left: 0;
   margin: 0;
 }
-.services-stages li {
+.services .services-stages li {
   counter-increment: stages;
   position: relative;
   padding-left: 3rem;
